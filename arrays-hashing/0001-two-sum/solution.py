@@ -3,9 +3,6 @@
 https://leetcode.com/problems/two-sum/
 
 Idea:
-Time:   O()
-Space:  O()
-Mistakes:
 """
 from typing import List
 
