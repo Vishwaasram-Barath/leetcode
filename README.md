@@ -2,15 +2,18 @@
 
 ## Progress
 
+### NeetCode 150
+
 <!-- PROGRESS:START -->
 
-**Solved: 5** (Easy 3 · Medium 2 · Hard 0) · Started: 0
+**Solved: 5** (Easy 3 · Medium 2 · Hard 0) · Started: 1
 
 | # | Title | Difficulty | Topic | Status |
 |---|-------|------------|-------|--------|
 | 1 | [Two Sum](arrays-hashing/0001-two-sum/solution.py) | Easy | Arrays & Hashing | ✅ |
 | 49 | [Group Anagrams](arrays-hashing/0049-group-anagrams/solution.py) | Medium | Arrays & Hashing | ✅ |
 | 217 | [Contains Duplicate](arrays-hashing/0217-contains-duplicate/solution.py) | Easy | Arrays & Hashing | ✅ |
+| 238 | [Product of Array Except Self](arrays-hashing/0238-product-of-array-except-self/solution.py) | Medium | Arrays & Hashing | 🚧 |
 | 242 | [Valid Anagram](arrays-hashing/0242-valid-anagram/solution.py) | Easy | Arrays & Hashing | ✅ |
 | 347 | [Top K Frequent Elements](arrays-hashing/0347-top-k-frequent-elements/solution.py) | Medium | Arrays & Hashing | ✅ |
 
