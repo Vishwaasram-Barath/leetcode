@@ -4,7 +4,7 @@
 
 <!-- PROGRESS:START -->
 
-**Solved: 4** (Easy 3 · Medium 1 · Hard 0) · Started: 0
+**Solved: 5** (Easy 3 · Medium 2 · Hard 0) · Started: 0
 
 | # | Title | Difficulty | Topic | Status |
 |---|-------|------------|-------|--------|
@@ -12,5 +12,6 @@
 | 49 | [Group Anagrams](arrays-hashing/0049-group-anagrams/solution.py) | Medium | Arrays & Hashing | ✅ |
 | 217 | [Contains Duplicate](arrays-hashing/0217-contains-duplicate/solution.py) | Easy | Arrays & Hashing | ✅ |
 | 242 | [Valid Anagram](arrays-hashing/0242-valid-anagram/solution.py) | Easy | Arrays & Hashing | ✅ |
+| 347 | [Top K Frequent Elements](arrays-hashing/0347-top-k-frequent-elements/solution.py) | Medium | Arrays & Hashing | ✅ |
 
 <!-- PROGRESS:END -->
