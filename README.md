@@ -6,7 +6,7 @@
 
 <!-- PROGRESS:START -->
 
-**Solved: 10** (Easy 4 · Medium 6 · Hard 0) · Started: 0
+**Solved: 11** (Easy 4 · Medium 7 · Hard 0) · Started: 0
 
 | # | Title | Difficulty | Topic | Status |
 |---|-------|------------|-------|--------|
@@ -15,6 +15,7 @@
 | 49 | [Group Anagrams](arrays-hashing/0049-group-anagrams/solution.py) | Medium | Arrays & Hashing | ✅ |
 | 125 | [Valid Palindrome](two-pointers/0125-valid-palindrome/solution.py) | Easy | Two Pointers | ✅ |
 | 128 | [Longest Consecutive Sequence](arrays-hashing/0128-longest-consecutive-sequence/solution.py) | Medium | Arrays & Hashing | ✅ |
+| 167 | [Two Sum II - Input Array Is Sorted](two-pointers/0167-two-sum-ii-input-array-is-sorted/solution.py) | Medium | Two Pointers | ✅ |
 | 217 | [Contains Duplicate](arrays-hashing/0217-contains-duplicate/solution.py) | Easy | Arrays & Hashing | ✅ |
 | 238 | [Product of Array Except Self](arrays-hashing/0238-product-of-array-except-self/solution.py) | Medium | Arrays & Hashing | ✅ |
 | 242 | [Valid Anagram](arrays-hashing/0242-valid-anagram/solution.py) | Easy | Arrays & Hashing | ✅ |
