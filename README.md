@@ -6,11 +6,12 @@
 
 <!-- PROGRESS:START -->
 
-**Solved: 11** (Easy 4 · Medium 7 · Hard 0) · Started: 0
+**Solved: 12** (Easy 4 · Medium 8 · Hard 0) · Started: 0
 
 | # | Title | Difficulty | Topic | Status |
 |---|-------|------------|-------|--------|
 | 1 | [Two Sum](arrays-hashing/0001-two-sum/solution.py) | Easy | Arrays & Hashing | ✅ |
+| 15 | [3Sum](two-pointers/0015-3sum/solution.py) | Medium | Two Pointers | ✅ |
 | 36 | [Valid Sudoku](arrays-hashing/0036-valid-sudoku/solution.py) | Medium | Arrays & Hashing | ✅ |
 | 49 | [Group Anagrams](arrays-hashing/0049-group-anagrams/solution.py) | Medium | Arrays & Hashing | ✅ |
 | 125 | [Valid Palindrome](two-pointers/0125-valid-palindrome/solution.py) | Easy | Two Pointers | ✅ |
