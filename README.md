@@ -6,13 +6,14 @@
 
 <!-- PROGRESS:START -->
 
-**Solved: 14** (Easy 4 · Medium 9 · Hard 1) · Started: 0
+**Solved: 15** (Easy 5 · Medium 9 · Hard 1) · Started: 0
 
 | # | Title | Difficulty | Topic | Status |
 |---|-------|------------|-------|--------|
 | 1 | [Two Sum](arrays-hashing/0001-two-sum/solution.py) | Easy | Arrays & Hashing | ✅ |
 | 11 | [Container With Most Water](two-pointers/0011-container-with-most-water/solution.py) | Medium | Two Pointers | ✅ |
 | 15 | [3Sum](two-pointers/0015-3sum/solution.py) | Medium | Two Pointers | ✅ |
+| 20 | [Valid Parentheses](stack/0020-valid-parentheses/solution.py) | Easy | Stack | ✅ |
 | 36 | [Valid Sudoku](arrays-hashing/0036-valid-sudoku/solution.py) | Medium | Arrays & Hashing | ✅ |
 | 42 | [Trapping Rain Water](two-pointers/0042-trapping-rain-water/solution.py) | Hard | Two Pointers | ✅ |
 | 49 | [Group Anagrams](arrays-hashing/0049-group-anagrams/solution.py) | Medium | Arrays & Hashing | ✅ |
