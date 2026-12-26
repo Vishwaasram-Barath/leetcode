@@ -6,7 +6,7 @@
 
 <!-- PROGRESS:START -->
 
-**Solved: 13** (Easy 4 · Medium 9 · Hard 0) · Started: 0
+**Solved: 14** (Easy 4 · Medium 9 · Hard 1) · Started: 0
 
 | # | Title | Difficulty | Topic | Status |
 |---|-------|------------|-------|--------|
@@ -14,6 +14,7 @@
 | 11 | [Container With Most Water](two-pointers/0011-container-with-most-water/solution.py) | Medium | Two Pointers | ✅ |
 | 15 | [3Sum](two-pointers/0015-3sum/solution.py) | Medium | Two Pointers | ✅ |
 | 36 | [Valid Sudoku](arrays-hashing/0036-valid-sudoku/solution.py) | Medium | Arrays & Hashing | ✅ |
+| 42 | [Trapping Rain Water](two-pointers/0042-trapping-rain-water/solution.py) | Hard | Two Pointers | ✅ |
 | 49 | [Group Anagrams](arrays-hashing/0049-group-anagrams/solution.py) | Medium | Arrays & Hashing | ✅ |
 | 125 | [Valid Palindrome](two-pointers/0125-valid-palindrome/solution.py) | Easy | Two Pointers | ✅ |
 | 128 | [Longest Consecutive Sequence](arrays-hashing/0128-longest-consecutive-sequence/solution.py) | Medium | Arrays & Hashing | ✅ |
