@@ -6,7 +6,7 @@
 
 <!-- PROGRESS:START -->
 
-**Solved: 16** (Easy 5 · Medium 10 · Hard 1) · Started: 0
+**Solved: 17** (Easy 5 · Medium 11 · Hard 1) · Started: 0
 
 | # | Title | Difficulty | Topic | Status |
 |---|-------|------------|-------|--------|
@@ -19,6 +19,7 @@
 | 49 | [Group Anagrams](arrays-hashing/0049-group-anagrams/solution.py) | Medium | Arrays & Hashing | ✅ |
 | 125 | [Valid Palindrome](two-pointers/0125-valid-palindrome/solution.py) | Easy | Two Pointers | ✅ |
 | 128 | [Longest Consecutive Sequence](arrays-hashing/0128-longest-consecutive-sequence/solution.py) | Medium | Arrays & Hashing | ✅ |
+| 150 | [Evaluate Reverse Polish Notation](stack/0150-evaluate-reverse-polish-notation/solution.py) | Medium | Stack | ✅ |
 | 155 | [Min Stack](stack/0155-min-stack/solution.py) | Medium | Stack | ✅ |
 | 167 | [Two Sum II - Input Array Is Sorted](two-pointers/0167-two-sum-ii-input-array-is-sorted/solution.py) | Medium | Two Pointers | ✅ |
 | 217 | [Contains Duplicate](arrays-hashing/0217-contains-duplicate/solution.py) | Easy | Arrays & Hashing | ✅ |
